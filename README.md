@@ -40,6 +40,7 @@
 - **[SnapGen](https://snapgen.ai/)** — AI-assisted visual generation for creative content.
 - **[Google Flow](https://labs.google/fx/it/tools/flow)** — AI filmmaking and visual storytelling workspace from Google Labs.
 - **[Suno.bi](https://suno.bi)** — Turn any Suno song into a karaoke music video.
+- **[MV Buddy](https://mvbuddy.com/)** — Paid, credit-based web studio for creating lip-sync, atmosphere, and singing-and-dance music videos from existing songs.
 - **[Eyecandy](https://eyecannndy.com/)** - Music video editing effects and ideas.
 - **[Aestethic Wiki](https://aesthetics.fandom.com/wiki/Aesthetic_Visual_Index)** - Browse, compare, and identify visual styles.
 
